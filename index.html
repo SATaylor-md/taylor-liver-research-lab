@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Taylor Liver Research Lab</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;max-width:900px;margin:2rem auto;padding:0 1rem;color:#111}
+    header{display:flex;justify-content:space-between;align-items:center}
+    /* Tabs */
+    .tabs{display:flex;gap:.5rem}
+    .tab-btn{background:transparent;border:1px solid transparent;padding:.4rem .7rem;border-radius:6px;cursor:pointer;color:#0366d6}
+    .tab-btn.active{background:#0366d6;color:#fff;border-color:#0366d6}
+    .tab-panel{margin-top:1.25rem}
+    .tab-panel[hidden]{display:none}
+    section{margin-top:2rem}
+    .card{border:1px solid #e1e4e8;padding:1rem;border-radius:6px}
+    ul{padding-left:1.2rem}
+    ul li{margin-bottom:1rem}
+    footer{margin-top:3rem;font-size:.9rem;color:#586069}
+    .logo-banner{background-color:#000;padding:2rem 1rem;margin-top:3rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+    .logo-banner img{max-height:80px;max-width:100%;object-fit:contain;flex:1;min-width:150px}
+    .team-member{display:flex;gap:1.5rem;margin-bottom:2rem;border:1px solid #e1e4e8;padding:1.5rem;border-radius:6px}
+    .team-member-photo{flex-shrink:0;display:flex;flex-direction:column;align-items:center}
+    .team-member-photo img{width:200px;height:200px;object-fit:cover;object-position:center;border-radius:6px}
+    .team-member-photo img.fit-contain{object-fit:contain}
+    .team-member-photo img.adjust-position{object-position:center 30%}
+    .team-member-badge{width:95px;height:95px;margin-top:1rem;object-fit:contain}
+    .team-member-info{flex:1}
+    .team-member-name{font-size:1.25rem;font-weight:600;margin-bottom:0.25rem}
+    .team-member-role{color:#586069;font-weight:500;margin-bottom:0.75rem}
+    .team-member-bio{line-height:1.6;color:#111}
+    .team-member-photo img.sarah-photo{height:220px;object-position:center 20%}
+    .news-item{display:flex;gap:2rem;margin-bottom:1.5rem;padding-bottom:1.5rem;border-bottom:1px solid #e1e4e8}
+    .news-date{flex-shrink:0;font-weight:600;min-width:120px;color:#586069}
+    .news-description{flex:1}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Taylor Liver Research Lab</h1>
+    <nav class="tabs">
+      <button data-tab="home" class="tab-btn" aria-controls="tab-home">Home</button>
+      <button data-tab="members" class="tab-btn" aria-controls="tab-members">Our Team</button>
+      <button data-tab="publications" class="tab-btn" aria-controls="tab-publications">Publications</button>
+      <button data-tab="news" class="tab-btn" aria-controls="tab-news">News and Events</button>
+    </nav>
+  </header>
+
+  <div class="tab-panel" id="tab-home" role="tabpanel">
+    <p class="card"><strong>The Taylor Lab</strong> investigates the immune mechanisms of cholestatic liver disease with a particular focus on biliary atresia. Even though a rare disease, biliary atresia is the leading indication for pediatric liver transplantation as there are no medical therapies proven to slow disease progression. The Taylor Lab aims to re-program specific cells within the immune system to reduce inflammation and promote repair in obstructive cholestasis. The lab has a particular focus on macrophages, an innate immune cell that is highly plastic and can adopt different cell states based on the tissue microenvironment. Our early data (Taylor et al. PLoS One 2021) identified functionally distinct macrophage subsets in human patients with biliary atresia. More recently, we have found similar subsets in the mouse model of biliary atresia (Gromer et al. Front Immunol 2025) that will enable us to translate findings from the mouse model to human disease. Ultimately, through a combination of mouse models, in vitro assays, human sample analyses, and bioinformatics our team aims to identify novel therapies that promote anti-inflammatory macrophage function and may improve patient outcomes.</p>
+
+    <figure style="max-width:100%;margin:1rem 0;text-align:center">
+      <img src="assets/images/figure1.png?v=2" alt="Taylor Lab illustration" style="max-width:100%;height:auto;border:1px solid #e1e4e8;padding:4px;border-radius:6px">
+      <figcaption style="font-size:0.9rem;color:#586069;margin-top:0.4rem">Created in BioRender. S. (2026) <a href="https://BioRender.com/72frlck" target="_blank" rel="noopener">https://BioRender.com/72frlck</a></figcaption>
+    </figure>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:sarah.taylor2@childrenscolorado.org">sarah.taylor2@childrenscolorado.org</a></p>
+    </section>
+  </div>
+
+  <div class="tab-panel" id="tab-members" role="tabpanel" hidden>
+   <h2>Our Team</h2>
+    
+   <div class="team-member">
+     <div class="team-member-photo">
+       <img src="assets/images/sarah-taylor.jpg" alt="Sarah A. Taylor, MD" class="sarah-photo">
+       <img src="assets/images/mentoring-badge.png" alt="Research Mentoring Essentials Badge" class="team-member-badge">
+     </div>
+     <div class="team-member-info">
+       <div class="team-member-name">Sarah A. Taylor, MD</div>
+       <div class="team-member-role">Principal Investigator</div>
+       <div class="team-member-bio">
+         <p>I am a pediatric hepatologist physician scientist with a research interest in the immunology of pediatric liver disease. My lab's research focus is on the role of macrophages in the immune pathogenesis of biliary atresia (BA), a cholestatic liver disease of infancy that is the leading cause of pediatric liver transplantation. I received research training as part of my Gastroenterology Fellowship at Columbia University and then as faculty at Lurie Children's Hospital of Chicago. In Chicago I established my research focus on macrophage heterogeneity in BA. I moved to the University of Colorado in November 2022 and continue to use mouse models of obstructive cholestasis, in vitro methods, and human samples to define how distinct macrophage subsets contribute to the pathogenesis of biliary obstruction. My research interests have allowed for successful mentorship of trainees in clinical, translational, and basic science research in the areas of cholestatic liver disease as well as neonatal acute liver failure.</p>
+       </div>
+     </div>
+   </div>
+
+   <div class="team-member">
+     <div class="team-member-photo">
+       <img src="assets/images/eric-katz.jpeg" alt="Eric Katz">
+     </div>
+     <div class="team-member-info">
+       <div class="team-member-name">Eric Katz</div>
+       <div class="team-member-role">Research Program Manager</div>
+       <div class="team-member-bio">
+         <p>Eric Katz is the Research Program Manager in the Taylor Lab. He oversees laboratory operations, develops and optimizes experimental workflows, mentors trainees, and supports collaborative research initiatives spanning molecular biology, genomics, and preclinical models of liver disease. He was born and raised in North Carolina before earning a B.S. in Biology from the University of Georgia, followed by an M.S. in Zoology from the University of Cape Town. His graduate research focused on the population genetics of wildlife species, after which he transitioned into biomedical research. Throughout his career, Eric has worked across academic, industry, and government research environments. Outside the laboratory, Eric enjoys exploring Colorado's mountains and trails, traveling internationally, and experiencing as much live music as possible.</p>
+       </div>
+     </div>
+   </div>
+
+   <div class="team-member">
+     <div class="team-member-photo">
+       <img src="assets/images/kathryn-kilpatrick.png" alt="Kathryn Kilpatrick" class="fit-contain" style="width:200px;height:200px">
+     </div>
+     <div class="team-member-info">
+       <div class="team-member-name">Kathryn Kilpatrick</div>
+       <div class="team-member-role">Research Professional</div>
+       <div class="team-member-bio">
+         <p>Kathryn Kilpatrick joined the Taylor Lab as a Research Professional in 2023. She completed her Master of Science in Biology in 2018 at the University of Colorado Denver. She then worked as a research assistant at the University of Colorado Anschutz Medical campus for 2 years before moving to Berlin, Germany where she worked as a medical technical assistant at the Charité University Medicine. In the Taylor Lab Kathryn leads in vitro and flow cytometry experiments.</p>
+       </div>
+     </div>
+   </div>
+
+   <div class="team-member">
+     <div class="team-member-photo">
+       <img src="assets/images/ioannis-ziogas.png" alt="Ioannis Ziogas" style="width:200px;height:200px">
+     </div>
+     <div class="team-member-info">
+       <div class="team-member-name">Dr. Ioannis A. Ziogas</div>
+       <div class="team-member-role">General Surgery Resident</div>
+       <div class="team-member-bio">
+         <p>Dr. Ioannis A. Ziogas graduated from the Aristotle University of Thessaloniki Medical School, Greece in 2019. Before starting his residency in 2022, he completed a Master of Public Health from the University of Edinburgh UK and a Postdoctoral Research Fellowship in Pediatric and Adult HPB and Transplant Surgery at Vanderbilt University Medical Center. He is currently a PGY-5 General Surgery Resident and PhD candidate at the University of Colorado. He completed a Postdoctoral Research Fellowship in Pediatric and Transplant Surgery at Children's Hospital Colorado in the Taylor Lab in 2026. He received a Stimulating Access to Research in Residency (NIH R38 equivalent) award and a Donor Alliance Foundation grant for his research focus on cell senescence in pediatric liver disease. Upon completion of his residency, he aspires to pursue a career in pediatric hepatobiliary and transplant surgery.</p>
+       </div>
+     </div>
+   </div>
+
+   <div class="team-member">
+     <div class="team-member-photo">
+       <img src="assets/images/lauren-maloney.jpg" alt="Lauren Maloney" class="adjust-position" style="width:180px;height:180px">
+     </div>
+     <div class="team-member-info">
+       <div class="team-member-name">Lauren (Lo) Maloney, MD</div>
+       <div class="team-member-role">Peds Heme/Onc Fellow</div>
+       <div class="team-member-bio">
+         <p>Dr. Maloney received the Stimulating Access to Research in Residency (NIH R38 equivalent) award in 2024 and joined the Taylor lab to pursue research on macrophage-T cell interactions in cholestatic liver disease. Dr. Maloney's prior research experiences have included work in the laboratory of Dr. Julia Maxson from Oregon Health & Science University that studies cellular and molecular changes associated with myeloid leukemia. She has a strong interest in both oncology and pediatric liver disease and ultimately aims to develop a career focus on hepatic malignancies. She started her fellowship in Pediatric Hematology-Oncology in 2026.</p>
+       </div>
+     </div>
+   </div>
+
+   <div class="team-member">
+     <div class="team-member-photo">
+       <img src="assets/images/alex-dodd.png" alt="Alex Dodd" class="fit-contain" style="width:200px;height:200px">
+     </div>
+     <div class="team-member-info">
+       <div class="team-member-name">Alex Dodd, MD</div>
+       <div class="team-member-role">Peds GI Fellow</div>
+       <div class="team-member-bio">
+         <p>Dr. Dodd is a Pediatric Gastroenterology fellow in the Taylor Lab. His research project aims to define the mechanism by which granulocyte macrophage stimulating factor (GM-CSF) regulates hepatic injury in biliary atresia (BA). Prior to medical school Alex received training in ultrasonography that laid the foundation for studies in image processing and analysis. In medical school (UT McGovern Medical School, Houston, TX), he led a research study aimed at defining to the efficacy of using ultrasound shear wave elastography for early detection of hepatic veno-occlusive disease, a disease with high morbidity in patients receiving stem cell transplant. He entered GI fellowship at Children's Hospital Colorado in 2024 with a strong interest in pediatric liver disease research.</p>
+       </div>
+     </div>
+   </div>
+  </div>
+
+  <div class="tab-panel" id="tab-publications" role="tabpanel" hidden>
+   <h2>Selected publications</h2>
+   <ul>
+      <li><a href="https://doi.org/10.1038/s41598-019-41148-7" target="_blank" rel="noopener">Taylor SA, Malladi P, Pan X, Wechsler JB, Hulse KE, Perlman H, Whitington PF. Oligoclonal immunoglobulin repertoire in biliary remnants of biliary atresia. Sci Rep. 2019;9:4508.</a></li>
+      <li><a href="https://doi.org/10.14814/phy2.14446" target="_blank" rel="noopener">Taylor SA, Yeap XY, Wang JJ, Gromer KD, Kriegermeier A, Green RM, Zhang ZJ. A novel murine model of reversible bile duct obstruction demonstrates rapid improvement of cholestatic liver injury. Physiol Rep. 2020;8:e14446.</a></li>
+      <li><a href="https://doi.org/10.1371/journal.pone.0244743" target="_blank" rel="noopener">Taylor SA, Chen SY, Gadhvi G, Feng L, Gromer KD, Abdala-Valencia H, Nam K, Dominguez ST, Montgomery AB, Reyfman PA, Ostilla L, Wechsler JB, Cuda CM, Green RM, Perlman H, Winter DR. Transcriptional profiling of pediatric cholestatic livers identifies three distinct macrophage populations. PLoS One. 2021;16:e0244743.</a></li>
+      <li><a href="https://doi.org/10.1038/s41598-023-41207-0" target="_blank" rel="noopener">Antala S, Gromer KD, Gadhvi G, Kriegermeier A, Wang JJ, Abdala-Valencia H, Wechsler JB, Perlman H, Winter DR, Zhang ZJ, Green RM, Taylor SA. Single-cell sequencing of a novel model of neonatal bile duct ligation in mice identifies macrophage heterogeneity in obstructive cholestasis. Sci Rep. 2023;13:14104.</a></li>
+      <li><a href="https://doi.org/10.1016/j.ajt.2024.12.025" target="_blank" rel="noopener">Ziogas IA, Yoeli D, Adams MA, Wachs ME, Feldman AG, Taylor SA. Living Donor Liver Transplantation for Young Biliary Atresia Recipients Is Associated With Improved Outcomes in the Modern Era. Pediatr Transplant. 2025;29(1):e70031.</a></li>
+      <li><a href="https://doi.org/10.1038/s41390-025-03804-9" target="_blank" rel="noopener">Taylor SA, Harpavat S, Gromer KD, Andreev V, Loomes KM, Bezerra JA, Jarasvaraparn C, Wang K, Horslen S, Rosenthal P, Teckman J, Valentino PL, Ng VL, Karpen SJ, Sokol RJ, Alonso EM, Mack CL, Childhood Liver Disease Research N. Increased serum GM-CSF at diagnosis of biliary atresia is associated with improved biliary drainage. Pediatr Res. 2025.</a></li>
+      <li><a href="https://doi.org/10.3389/fimmu.2025.1506195" target="_blank" rel="noopener">Gromer KD, Chen SY, Gadhvi G, Feng L, Shearn C, Antala S, Wechsler JB, Cuda CM, Mack CL, Sokol RJ, Janssen WJ, Green RM, Perlman H, Winter DR, Taylor SA. Transcriptional analysis of murine biliary atresia identifies macrophage heterogeneity and subset-specific macrophage functions. Front Immunol. 2025;16:1506195.</a></li>
+      <li><a href="https://doi.org/10.1097/pas.0000000000002454" target="_blank" rel="noopener">Conover KR, Saul S, Chapin CA, Alonso EM, Gupta A, Bodmer JL, Lovell M, Melin-Aldana H, Taylor SA. Defining a Histologic Scoring System for Gestational Alloimmune Liver Disease. Am J Surg Pathol. 2025.</a></li>
+      <li><a href="https://doi.org/10.1038/s41575-025-01114-3" target="_blank" rel="noopener">Taylor SA, Bader GD, MacParland S, et al. Towards a reference cell atlas of liver diversity over the human lifespan. Nat Rev Gastroenterol Hepatol. 2025;23:97-109.</a></li>
+    </ul>
+    <p><a href="https://www.ncbi.nlm.nih.gov/myncbi/1DSKez284UHA-/bibliography/public/" target="_blank" rel="noopener">A complete list of Published Work by Sarah Taylor can be found in MyBibliography</a></p>
+  </div>
+
+  <div class="tab-panel" id="tab-news" role="tabpanel" hidden>
+    <h2>News and Events</h2>
+    <div class="news-item">
+      <div class="news-date">June 2026</div>
+      <div class="news-description">Dr. Taylor was awarded an R01 from NIDDK entitled "Defining the role for polyamines in cholestatic liver disease."</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">June 2026</div>
+      <div class="news-description">Dr. Taylor received the Pilot Grant Award from the Colorado Child Health Research Institute and Children's Hospital Colorado for her work on cellular reprogramming in cholestatic liver disease.</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">November 2025</div>
+      <div class="news-description">Dr. Ziogas received a Donor Alliance Foundation grant for his translational project investigating the effect of donor cellular senescence on pediatric liver transplant outcomes.</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">November 2024</div>
+      <div class="news-description">Dr. Ziogas was awarded the StARR (Stimulating Access to Research in Residency) Award.</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">September 2024</div>
+      <div class="news-description">Dr. Taylor was awarded the NASPGHAN Foundation Mid-Level Career Development Award for her project entitled "Defining the Role for Macrophage Efferocytosis in Biliary Atresia"</div>
+    </div>
+    <div class="news-item">
+      <div class="news-date">December 2023</div>
+      <div class="news-description">Dr. Maloney was awarded the StARR (Stimulating Access to Research in Residency) Award.</div>
+    </div>
+  </div>
+
+  <script>
+    // Simple tab handling with hash support
+    document.addEventListener('DOMContentLoaded', function () {
+      const buttons = document.querySelectorAll('.tab-btn');
+      const panels = document.querySelectorAll('.tab-panel');
+      function show(name) {
+        panels.forEach(p => {
+          if (p.id === 'tab-' + name) p.hidden = false; else p.hidden = true;
+        });
+        buttons.forEach(b => b.dataset.tab === name ? b.classList.add('active') : b.classList.remove('active'));
+        // set hash without scrolling
+        if (name === 'home') history.replaceState(null, '', location.pathname + location.search);
+        else history.replaceState(null, '', '#'+name);
+      }
+      buttons.forEach(b => b.addEventListener('click', function () { show(this.dataset.tab); }));
+      const hashName = location.hash.replace('#','');
+      const valid = ['home','members','publications'];
+      if (valid.includes(hashName)) show(hashName); else show('home');
+    });
+  </script>
+
+  <div class="logo-banner">
+    <img src="assets/images/cuanschutz-logo.png" alt="CU Anschutz Logo">
+    <img src="assets/images/chco-logo.png" alt="Children's Hospital Colorado Logo">
+  </div>
+</body>
+</html>
